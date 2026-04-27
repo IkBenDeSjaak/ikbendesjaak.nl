@@ -2,12 +2,12 @@
 
 This is the repository for my personal website, [ikbendesjaak.nl](https://ikbendesjaak.nl).
 
-### Installation
+## Installation
 
 To run this project locally clone this repository and run the following commands:
 
 ```bash
-$ cd ikbendesjaak.nl
-$ npm install
-$ npm run dev
+cd ikbendesjaak.nl
+npm install
+npm run dev
 ```

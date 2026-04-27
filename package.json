@@ -8,19 +8,19 @@
         "@emotion/styled": "^11.13.5",
         "@mui/icons-material": "^6.1.9",
         "@mui/material": "^6.1.9",
-        "@testing-library/jest-dom": "^4.2.4",
-        "@testing-library/react": "^9.3.2",
-        "@testing-library/user-event": "^7.1.2",
-        "date-fns": "^2.28.0",
+        "@testing-library/jest-dom": "^6.9.1",
+        "@testing-library/react": "^16.3.2",
+        "@testing-library/user-event": "^14.6.1",
+        "date-fns": "^4.1.0",
         "gray-matter": "^4.0.3",
-        "next": "^14.2.18",
-        "react": "^18.3.1",
+        "next": "16.2.4",
+        "react": "19.2.5",
         "react-device-detect": "^2.2.3",
-        "react-dom": "^18.3.1",
+        "react-dom": "19.2.5",
         "react-swipeable": "^7.0.2",
-        "remark": "^14.0.2",
-        "remark-gfm": "^3.0.1",
-        "remark-html": "^15.0.1",
+        "remark": "^15.0.1",
+        "remark-gfm": "^4.0.1",
+        "remark-html": "^16.0.1",
         "sass": "^1.43.2"
     },
     "scripts": {
@@ -48,14 +48,8 @@
             "last 1 safari version"
         ]
     },
-    "standard": {
-        "ignore": [
-            "/build"
-        ]
-    },
     "devDependencies": {
-        "eslint-config-next": "^14.2.18",
-        "replace-in-files-cli": "^2.0.0",
-        "standard": "^16.0.4"
+        "eslint-config-next": "16.2.4",
+        "replace-in-files-cli": "^2.0.0"
     }
 }
